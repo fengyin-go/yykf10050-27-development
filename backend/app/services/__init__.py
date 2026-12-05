@@ -19,6 +19,10 @@ from app.services.statute import StatuteService
 from app.services.feedback import FeedbackService
 from app.services.obligation import ObligationService
 from app.services.penalty import PenaltyService
+from app.services.penalty_clause import PenaltyClauseService
+from app.services.penalty_approval import PenaltyApprovalService
+from app.services.penalty_amount import PenaltyAmountService
+from app.services.penalty_settlement import PenaltySettlementService
 from app.services.history import HistoryService
 from app.services.batch import BatchService
 from app.services.report import ReportService
@@ -41,6 +45,10 @@ SERVICES: dict[str, BaseModuleService] = {
     "feedback": FeedbackService(),
     "obligation": ObligationService(),
     "penalty": PenaltyService(),
+    "penalty_clause": PenaltyClauseService(),
+    "penalty_approval": PenaltyApprovalService(),
+    "penalty_amount": PenaltyAmountService(),
+    "penalty_settlement": PenaltySettlementService(),
     "history": HistoryService(),
     "batch": BatchService(),
     "report": ReportService(),
